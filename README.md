@@ -21,6 +21,10 @@ Bot de grindeo para **Black Desert Online** que se guía solo con lo que se ve e
 
 Lo que estoy probando ahora en esta versión. Cuando algo quede confirmado en el juego, pasa a "Mi bot".
 
+### 🎥 Video: calibrando el bot
+
+[![Calibrando el bot](https://img.youtube.com/vi/wlt-3lbi7G0/hqdefault.jpg)](https://youtu.be/wlt-3lbi7G0)
+
 | Qué | Estado | Notas |
 | --- | --- | --- |
 | Calibración desde el juego (F7, F7 y F6 para guardar, con pitidos) | 🟡 probando | |
@@ -34,6 +38,10 @@ Estados: 🟡 probando · ✅ funciona · ❌ falla
 ## ✅ Mi bot (ajustado y calibrado)
 
 Cómo me funciona a mí, ya ajustado. Sirve de referencia, pero tus números van a cambiar según tu clase, tu ruta y tu equipo.
+
+### 🎥 Video: el bot corriendo
+
+[![El bot corriendo](https://img.youtube.com/vi/2doe8yLctH8/hqdefault.jpg)](https://youtu.be/2doe8yLctH8)
 
 | | |
 | --- | --- |
