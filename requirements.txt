@@ -1,0 +1,9 @@
+mss
+numpy
+opencv-python
+pydirectinput
+keyboard
+customtkinter
+pillow
+qrcode
+rapidocr_onnxruntime

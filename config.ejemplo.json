@@ -1,0 +1,245 @@
+{
+  "titulo_ventana": "Black Desert",
+  "barra_hp": {
+    "x": 0,
+    "y": 0,
+    "ancho": 0
+  },
+  "color_hp": [
+    158,
+    48,
+    38
+  ],
+  "tolerancia_color": 60,
+  "minimapa": {
+    "x": 0,
+    "y": 0,
+    "ancho": 0,
+    "alto": 0
+  },
+  "minimapa_circular": false,
+  "minimapa_ignorar": [
+    [
+      0,
+      0,
+      269,
+      52
+    ],
+    [
+      0,
+      190,
+      269,
+      44
+    ]
+  ],
+  "minimapa_gira": false,
+  "grados_por_px": null,
+  "carpeta_ruta": "ruta",
+  "navegacion": {
+    "tecla_avanzar": "w",
+    "llegada_px": 6,
+    "llegada_paso_px": 5,
+    "puntos_precisos": [],
+    "llegada_pelea_px": 3,
+    "apuntar_parada_px": 0.5,
+    "variacion_pelea_px": 0,
+    "correr": {
+      "tecla": "shift",
+      "modo": "siempre",
+      "soltar_antes_pelea_px": 14,
+      "factor": 1.5,
+      "soltar_antes_px": 40,
+      "aprender_soltar": true,
+      "min_soltar_px": 9,
+      "max_soltar_px": 20,
+      "objetivo_seg_soltar": [
+        0.6,
+        1.0
+      ]
+    },
+    "anticipo_seg": 0.11,
+    "anticipo_rapido_seg": 0.2,
+    "vel_rapida_px_s": 18,
+    "aprender_frenada_punto": true,
+    "ganancia_frenada_punto": 0.25,
+    "min_frenada_extra_px": -2.0,
+    "max_frenada_extra_px": 6.0,
+    "aprender_frenada": false,
+    "max_seg_parar": 0.12,
+    "max_seg_parar_extra": 0,
+    "quieto_px": 0.6,
+    "aviso_pasado_px": 2.5,
+    "ajustes_finos": 3,
+    "asentar_seg": 0.12,
+    "tolerancia_atras_px": 4,
+    "auto_punto_px": 20,
+    "ganancia": 0.7,
+    "giro_max_por_lectura": 35,
+    "apuntar_si_error_grados": 25,
+    "max_seg_confirmar_giro": 0.6,
+    "confirmar_giro_grados": 15,
+    "rumbo_por_cono": true,
+    "cono_contraste_min": 15,
+    "retraso_minimapa_seg": "auto",
+    "seg_medir_rumbo": 0.35,
+    "seg_sin_progreso": 1.5,
+    "seg_sin_progreso_conocido": 0.9,
+    "intentos_desatascar": 3,
+    "dar_por_llegado_px": 15,
+    "desvios_virtuales": true,
+    "margen_via_px": 2.0,
+    "max_via_px": 25,
+    "max_saltos_seguidos": 2,
+    "max_reubicaciones": 3,
+    "max_lecturas_perdido": 25,
+    "pelear_si_pierde_hp": 0.08,
+    "aprender_atascos": false,
+    "max_puntos_aprendidos": 20,
+    "llegada_via_px": 3,
+    "max_fallos_via": 2,
+    "olvidar_vias": [],
+    "max_seg_via": 3.0
+  },
+  "tecla_pocion": "1",
+  "hp_pocion": 0.55,
+  "cooldown_pocion": 3,
+  "hp_critico": 0.15,
+  "segundos_critico": 4,
+  "max_minutos": 0,
+  "tecla_iniciar": "f8",
+  "tecla_salir": "f9",
+  "seg_tecla_sostenida": 0.3,
+  "temporizados": [],
+  "combate": {
+    "casts_por_punto": [
+      1.0
+    ],
+    "jitter": 0.25,
+    "micro_pausa": {
+      "cada_n_casts": [
+        8,
+        20
+      ],
+      "segundos": [
+        1.5,
+        2.0
+      ],
+      "mirar_alrededor_giro": 120
+    },
+    "click_izquierdo": {
+      "cada_n_puntos": [
+        3,
+        3
+      ],
+      "clics": [
+        2,
+        2
+      ],
+      "mantener": 0.1,
+      "espera": 0.6
+    }
+  },
+  "ojos": {
+    "activar": true,
+    "saltar_vacios": false,
+    "min_mobs_parar": 1,
+    "centrar_pack": {
+      "activar": false,
+      "radio_px": 10,
+      "min_mobs": 2,
+      "min_px": 2.5,
+      "max_desvio_px": 4,
+      "max_paso_seg": 0.5,
+      "encarar_desde_px": 1.5,
+      "encarar_grados": 60
+    },
+    "aprender_sitio": {
+      "activar": false,
+      "ganancia": 0.3,
+      "max_px": 4.0,
+      "min_vivos": 2
+    },
+    "mirar_antes_px": 30,
+    "radio_pack_px": 20,
+    "radio_px": 8,
+    "max_extra": 4,
+    "max_golpes_sin_cambio": 2,
+    "tolerancia_iguales_px": 1.5,
+    "espera_tras_cast": 0.35,
+    "giro_min_grados": 20,
+    "giro_busqueda": 180,
+    "margen_tras_giro": 0.04,
+    "tranquilo_tras_visitas": 99999,
+    "revisar_tranquilos": 0.34,
+    "tasa_tranquilo": 0.12,
+    "acercarse": false,
+    "alcance_px": 6,
+    "max_paso_seg": 0.8,
+    "radio_bloqueo_px": 12,
+    "casts_bloqueo": 2,
+    "max_peleas_bloqueo": 3,
+    "cazar": {
+      "activar": false,
+      "min_px": 12,
+      "max_px": 35,
+      "min_mobs": 2,
+      "max_por_punto": 1,
+      "max_seg": 6.0,
+      "max_fallos": 2,
+      "max_extra": 2
+    }
+  },
+  "capturas": {
+    "activar": false,
+    "carpeta": "capturas",
+    "max": 90,
+    "monitor": 1,
+    "puntos": []
+  },
+  "rotacion": [
+    {
+      "nombre": "Habilidad principal",
+      "teclas": [
+        "rmb"
+      ],
+      "mantener": 0.1,
+      "espera": 0.3
+    }
+  ],
+  "estadisticas": {
+    "activar": true,
+    "traza": false,
+    "fotos_atascos": true,
+    "max_fotos_atascos": 150
+  },
+  "diagnostico_minimapa": {
+    "activar": false,
+    "carpeta": "minimapas",
+    "forzar_mirar": false,
+    "max": 3000
+  },
+  "vida_numero": {
+    "activar": false,
+    "x": 0,
+    "y": 0,
+    "ancho": 0,
+    "alto": 0,
+    "giro": 120,
+    "golpes": 1
+  },
+  "objetos": {
+    "activar": false,
+    "x": 0,
+    "y": 0,
+    "ancho": 0,
+    "alto": 0,
+    "cada_seg": 5,
+    "max_salto": 500
+  },
+  "remoto": {
+    "activar": true,
+    "puerto": 8765,
+    "clave": "",
+    "ntfy_tema": ""
+  }
+}

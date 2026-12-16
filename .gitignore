@@ -1,0 +1,23 @@
+# Configuración y datos personales (se crean al usar el bot)
+config.json
+ruta/
+estadisticas/
+capturas/
+minimapas/
+minimapa_captura.png
+traza_*.csv
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Binarios y descargas
+*.exe
+*.zip
+
+# Sistema
+Thumbs.db
+desktop.ini
+.DS_Store
