@@ -134,6 +134,9 @@ Optional:
 
 Everything the bot generates while you use it (`config.json`, `ruta/`, `estadisticas/`, captures) **is not uploaded to git**: it is listed in `.gitignore`.
 
+Note: I’ve only tested this with the Fighter class. I could test it with other classes, but it will take some time since I don’t have many classes at a high enough level.
+
+
 ## License
 
 [MIT](LICENSE).
